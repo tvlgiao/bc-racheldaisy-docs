@@ -1,60 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    
-    <url>
-     <loc>http://racheldaisy-default-demo.mybigcommerce.com/s/index.html</loc>
-     <lastmod>2018-04-19</lastmod>
-     <changefreq>daily</changefreq>
-    </url>
-    
-
-    
-    <url>
-     <loc>http://racheldaisy-default-demo.mybigcommerce.com/s/installation/index.html</loc>
-     <lastmod>2018-04-19</lastmod>
-     <changefreq>daily</changefreq>
-    </url>
-    
-
-    
-    <url>
-     <loc>http://racheldaisy-default-demo.mybigcommerce.com/s/quickstart/index.html</loc>
-     <lastmod>2018-04-19</lastmod>
-     <changefreq>daily</changefreq>
-    </url>
-    
-
-    
-    <url>
-     <loc>http://racheldaisy-default-demo.mybigcommerce.com/s/customization/index.html</loc>
-     <lastmod>2018-04-19</lastmod>
-     <changefreq>daily</changefreq>
-    </url>
-    
-
-    
-    <url>
-     <loc>http://racheldaisy-default-demo.mybigcommerce.com/s/settings/index.html</loc>
-     <lastmod>2018-04-19</lastmod>
-     <changefreq>daily</changefreq>
-    </url>
-    
-
-    
-    <url>
-     <loc>http://racheldaisy-default-demo.mybigcommerce.com/s/faqs/index.html</loc>
-     <lastmod>2018-04-19</lastmod>
-     <changefreq>daily</changefreq>
-    </url>
-    
-
-    
-    <url>
-     <loc>http://racheldaisy-default-demo.mybigcommerce.com/s/support/index.html</loc>
-     <lastmod>2018-04-19</lastmod>
-     <changefreq>daily</changefreq>
-    </url>
-    
-
+  <url>
+    <loc>https://bc-racheldaisy-docs.papathemes.com/customization/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bc-racheldaisy-docs.papathemes.com/faqs/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bc-racheldaisy-docs.papathemes.com/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bc-racheldaisy-docs.papathemes.com/installation/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bc-racheldaisy-docs.papathemes.com/quickstart/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bc-racheldaisy-docs.papathemes.com/settings/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://bc-racheldaisy-docs.papathemes.com/support/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
 </urlset>

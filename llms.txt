@@ -1,0 +1,20 @@
+# Rachel Daisy BigCommerce Theme Documentation
+
+> Rachel Daisy is a BigCommerce jewelry theme by PapaThemes. Theme designed and developed by papathemes. Contact for support via email contact@papathemes.com.
+
+Official documentation by PapaThemes. Product page: https://papathemes.com/rachel-daisy-bigcommerce-jewelry-theme-google-amp-support/
+
+## Documentation
+
+- [Home](https://bc-racheldaisy-docs.papathemes.com/): Theme designed and developed by papathemes. Contact for support via email contact@papathemes.com.
+- [Customization](https://bc-racheldaisy-docs.papathemes.com/customization/): This page will explain all configuration available and how to edit each section appear on theme. Let's view the first homepage.
+- [FAQs](https://bc-racheldaisy-docs.papathemes.com/faqs/): Open Theme Editor > Carousel section > check to the option Allows image to stretch on large screens:
+- [Install the theme](https://bc-racheldaisy-docs.papathemes.com/installation/): When a new theme appears, click on the button Apply Theme as showing below:
+- [Quick Start Guide](https://bc-racheldaisy-docs.papathemes.com/quickstart/): This theme provides a powerful Theme Editor with many options let you change styles, colors, fonts and more.
+- [Theme Settings](https://bc-racheldaisy-docs.papathemes.com/settings/): Theme Settings or Theme Editor is a graphical user interface, lets you configure all features which the theme supports.
+- [Help & Support](https://bc-racheldaisy-docs.papathemes.com/support/): If you have any problem, don't hesistate to contact us via email tvlgiao@gmail.com.
+
+## Optional
+
+- [PapaThemes](https://papathemes.com/): BigCommerce and nopCommerce themes, apps and customization services
+- [Contact PapaThemes](https://papathemes.com/contact-us/)
